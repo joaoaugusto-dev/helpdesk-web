@@ -4,6 +4,8 @@
 
 **Experimente:** https://helpdeskweb.joaoaugusto.dev (o botão "Preencher com a conta de teste" entra sozinho).
 
+> **Projeto acadêmico.** Trabalho da disciplina de Desenvolvimento de Interfaces, feito para praticar a construção da interface. É um protótipo: **não é um sistema funcional** nem foi feito para uso real.
+
 Sistema de chamados com login por JWT e dois perfis (usuário e administrador). Front em React + TypeScript e API em Node.js (Express).
 
 | Pasta | O que é |
