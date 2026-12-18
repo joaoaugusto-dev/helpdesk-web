@@ -1,5 +1,9 @@
 # HelpDesk Lite
 
+[![Demo](https://img.shields.io/badge/demo-helpdeskweb.joaoaugusto.dev-1a5cff?style=for-the-badge)](https://helpdeskweb.joaoaugusto.dev)
+
+**Experimente:** https://helpdeskweb.joaoaugusto.dev (o botão "Preencher com a conta de teste" entra sozinho).
+
 Sistema de chamados com login por JWT e dois perfis (usuário e administrador). Front em React + TypeScript e API em Node.js (Express).
 
 | Pasta | O que é |
